@@ -1,0 +1,13 @@
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.aps
+*.ncb
+*.suo
+*.pdb
+*.ilk
+*.exp
+*.lib
